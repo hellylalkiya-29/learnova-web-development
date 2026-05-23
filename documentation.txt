@@ -1,0 +1,20 @@
+LEARNOVA INTERNSHIP DOCUMENTATION
+
+Intern Name: Helly J Lalkiya
+Role: Web Development Intern
+Project Scope: Implementation of 3 scalable frontend systems.
+
+CONTRIBUTIONS & IMPLEMENTATION DETAILS:
+
+1. Landing Page Hierarchy
+- Structured semantic layouts utilizing native CSS Flexbox and Grid assets.
+- Implemented responsive design cards that scale dynamically across smartphone, tablet, and desktop viewports.
+
+2. Temperature Converter Web Engine
+- Engineered data type checking constraints using JavaScript's isNaN() validation mechanism.
+- Embedded conversion routing logic supporting bidirectional scale transformations across Celsius, Fahrenheit, and Kelvin bounds.
+
+3. Stateful Task Management Application (To-Do Webapp)
+- Created an in-memory data tracking array to separate "Pending" and "Completed" task records dynamically.
+- Programmed functional event handlers enabling full inline text string overrides (Edits) and absolute deletion mappings.
+- Leveraged native JavaScript Date constructor instances to generate absolute creation and completion timestamps.
