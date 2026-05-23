@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Precision Temperature Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="converter-container">
+        <h2>Temperature Converter</h2>
+        
+        <div class="input-group">
+            <label for="degreeInput">Enter Temperature</label>
+            <input type="text" id="degreeInput" placeholder="e.g., 32" autocomplete="off">
+            <small id="error-msg" class="error-hidden">Please enter a valid numeric value.</small>
+        </div>
+
+        <div class="input-group">
+            <label for="unitSelect">From Unit</label>
+            <select id="unitSelect">
+                <option value="C">Celsius (°C)</option>
+                <option value="F">Fahrenheit (°F)</option>
+                <option value="K">Kelvin (K)</option>
+            </select>
+        </div>
+
+        <button id="convertBtn">Convert Scales</button>
+
+        <div class="result-display">
+            <p id="resultText">Result will appear here...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

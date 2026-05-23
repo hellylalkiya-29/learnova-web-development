@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taskflow App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-wrapper">
+        <header>
+            <h1>Taskflow Workspace</h1>
+            <p>Organize, track, and execute your milestones</p>
+        </header>
+
+        <div class="input-panel">
+            <input type="text" id="todoInput" placeholder="Add a new goal..." autocomplete="off">
+            <button id="addTodoBtn">Add Task</button>
+        </div>
+
+        <main class="lists-container">
+            <div class="list-section">
+                <h2>Pending Tasks (<span id="pendingCount">0</span>)</h2>
+                <ul id="pendingList" class="todo-list"></ul>
+            </div>
+
+            <div class="list-section">
+                <h2>Completed Tasks (<span id="completedCount">0</span>)</h2>
+                <ul id="completedList" class="todo-list completed-view"></ul>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
